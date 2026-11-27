@@ -1,0 +1,6 @@
+parse_config:
+  zmk_combos:
+    combo_tab:
+      align: top
+    combo_del:
+      align: top
